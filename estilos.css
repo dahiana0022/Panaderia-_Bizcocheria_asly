@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffedd4f3;
+    color: #ffffff;
+    }
+
+    header {
+    width: 100%;
+    background-image:url(panes/almohabana.jpeg) ;
+    background-repeat: no-repeat;
+    background-position: 10px;
+    padding: 50px;
+    font-size: 3em;
+    font-weight: bold;
+    margin: 16px ;
+    margin-left: 100px;
+    border-radius: 10px;
+
+    }
+
+    .contenedor {
+    display: flex;
+    flex-direction: row;
+    }
+
+    .contenido {
+    flex: 1;
+    padding: 20px;
+    }
+
+    .galeria img {
+    height: 500px;
+    width: 540px;
+    background-image: none;
+    background-size: cover;
+    border-radius: 50%;
+    margin-top: 2%;
+    margin-left: 8%;
+    }
+
+    .opiniones {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #f0b673ee;
+    text-align: center;
+    border-bottom: 6px solid #ccc;
+    border-radius: 10px;
+    }
+
+    .opiniones textarea {
+    color: #000000;
+    width: 80%;
+    height: 100px;
+    margin: 10px ;
+    
+    }
+
+    .parrafo{
+    font-size: large;
+    color: #000000;
+    border-radius: 6px;
+    text-align: left;
+    margin-top: 8%;
+    margin-left: 5%;
+    }
+
+    .parrafo2{
+    font-size: large;
+    color: #000000;
+    text-align: left;
+    margin-top: 8%;
+    margin-left: 5%;
+    }
+
+    .parrafo3{
+    font-size: large;
+    color: #000000;
+    text-align: left;
+    margin-top: 8%;
+    margin-left: 5%;
+    }
+
+    .parrafo4{
+    font-size: large;
+    color: #000000;
+    text-align: left;
+    margin-top: 8%;
+    margin-left: 5%;
+    }
+
+    .formulario{
+    color: #000000;
+    text-align: center;
+    border-radius: 3px;
+    margin-left: 45px;
+    }
+
+    .h3{
+    color: #000000;
+    text-align: center;
+    margin-top: 8%;
+    }
+
+    .h5{
+    color: #000000;
+    text-align: center;
+    }
+
+    .form{
+    background-color: rgb(247, 213, 175);
+    height: 260px;
+    border-radius: 10px;
+    }
